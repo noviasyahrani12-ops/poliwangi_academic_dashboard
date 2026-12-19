@@ -1,3 +1,5 @@
+
+@'
 # TUGAS INDIVIDU PEMROGRAMAN PERANGKAT BERGERAK
 
 **Nama:** Novia Syahrani  
@@ -11,27 +13,19 @@ Repository ini berisi kumpulan tugas individu mata kuliah Pemrograman Perangkat 
 
 ## Daftar Modul
 
-| Modul | Materi 
-| 01 | Profile Screen 
-| 02 | Declarative UI & Responsive Layout 
-| 03 | Navigation & State Management 
-| 04 | Announcement 
-| 05 | Task Management & Local Storage 
-| 06 | Authentication & Session Management 
-| 07 | MVVM & Repository Pattern 
+| Modul | Materi |
 
-## Struktur Folder
+| 01 | Profile Screen |
+| 02 | Declarative UI & Responsive Layout |
+| 03 | Navigation & State Management |
+| 04 | Announcement |
+| 05 | Task Management & Local Storage |
+| 06 | Authentication & Session Management |
+| 07 | MVVM & Repository Pattern |
 
-```text
-lib/
-├── modul_01/
-├── modul_02/
-├── modul_03/
-├── modul_04/
-├── modul_05/
-├── modul_06/
-└── modul_07/
-```
+## Dokumentasi Tugas
+
+Dokumentasi masing-masing modul tersedia di folder `tugas_individu/`.
 
 ## Teknologi
 
@@ -45,11 +39,6 @@ lib/
 
 ## Cara Menjalankan
 
-1. Pastikan Flutter SDK sudah terinstal.
-2. Clone repository.
-3. Masuk ke folder proyek.
-4. Jalankan perintah:
-
 ```bash
 flutter pub get
 flutter run
@@ -58,3 +47,4 @@ flutter run
 ## Tujuan
 
 Repository ini digunakan sebagai dokumentasi dan pengumpulan tugas individu praktikum Pemrograman Perangkat Bergerak Modul 01–07.
+'@ | Set-Content -Encoding UTF8 README.md
